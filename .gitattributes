@@ -1,0 +1,10 @@
+*.rs text linguist-language=Rust
+*.toml text
+*.md text
+*.json text
+tools/*.py linguist-vendored
+assets/*.svg linguist-vendored
+*.gif binary
+*.png binary
+bin/ara897 text eol=lf
+Makefile text eol=lf
